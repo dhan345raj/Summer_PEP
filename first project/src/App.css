@@ -1,0 +1,165 @@
+/* ── Reset ── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f0f2f5;
+  color: #222;
+  min-height: 100vh;
+}
+
+/* ── App wrapper ── */
+.app {
+  max-width: 860px;
+  margin: 40px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ── Card ── */
+.card {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 24px 28px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* ── Section headings ── */
+h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #4f8ef7;
+  display: inline-block;
+}
+
+/* ── Counter ── */
+.counter-row {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.counter-row button {
+  width: 36px;
+  height: 36px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  background: #4f8ef7;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.counter-row button:hover {
+  background: #3a7be0;
+}
+
+.counter-row span {
+  min-width: 52px;
+  text-align: center;
+  height: 36px;
+  line-height: 36px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background: #f0f4ff;
+  border: 1px solid #c7d8fc;
+  color: #1a1a2e;
+  margin: 0 4px;
+  border-radius: 4px;
+}
+
+/* ── Form ── */
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.form-row input,
+.form-row select {
+  flex: 1 1 160px;
+  height: 38px;
+  padding: 0 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  background: #fafafa;
+  color: #333;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-row input:focus,
+.form-row select:focus {
+  border-color: #4f8ef7;
+  background: #fff;
+}
+
+.form-row input::placeholder {
+  color: #aaa;
+}
+
+/* ── Add Button ── */
+.add-btn {
+  height: 38px;
+  padding: 0 22px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  background: #4f8ef7;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.add-btn:hover {
+  background: #3a7be0;
+}
+
+/* ── Student Data ── */
+.student-data {
+  margin-top: 20px;
+  border-top: 1px solid #eee;
+  padding-top: 16px;
+}
+
+.student-data h2 {
+  margin-bottom: 14px;
+}
+
+.student-data p {
+  font-size: 1rem;
+  color: #111;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.student-data p strong {
+  color: #1a1a2e;
+  margin-right: 6px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .app {
+    margin: 20px auto;
+  }
+
+  .form-row input,
+  .form-row select {
+    flex: 1 1 100%;
+  }
+}

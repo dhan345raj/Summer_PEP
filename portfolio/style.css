@@ -1,0 +1,295 @@
+/* ── Reset & Base ── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 16px;
+  color: #222;
+  background: #fff;
+  line-height: 1.7;
+}
+
+a {
+  color: #1a73e8;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ── Navbar ── */
+#navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-name {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #111;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.nav-links a:hover {
+  color: #1a73e8;
+  text-decoration: none;
+  border-bottom: 2px solid #1a73e8;
+  padding-bottom: 2px;
+}
+
+/* ── Sections ── */
+section {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  border-bottom: 1px solid #eee;
+}
+
+section:last-of-type {
+  border-bottom: none;
+}
+
+h2 {
+  font-size: 1.4rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #444;
+  border-bottom: 2px solid #1a73e8;
+  display: inline-block;
+  padding-bottom: 4px;
+  margin-bottom: 28px;
+}
+
+/* ── About ── */
+#about {
+  text-align: center;
+  padding-top: 80px;
+}
+
+#about h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.tagline {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 18px;
+  font-style: italic;
+}
+
+.about-text {
+  max-width: 620px;
+  margin: 0 auto 22px;
+  color: #333;
+}
+
+.about-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.about-links a {
+  padding: 8px 20px;
+  border: 1px solid #1a73e8;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.about-links a:hover {
+  background: #1a73e8;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* ── Skills ── */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.skill-card {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 16px 18px;
+}
+
+.skill-card h3 {
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+  color: #1a73e8;
+}
+
+.skill-card p {
+  font-size: 0.9rem;
+  color: #444;
+}
+
+/* ── Education ── */
+.edu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.edu-item {
+  border-left: 3px solid #1a73e8;
+  padding-left: 16px;
+}
+
+.edu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.edu-school {
+  font-weight: bold;
+  font-size: 1rem;
+  color: #111;
+}
+
+.edu-date {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.edu-place {
+  font-size: 0.85rem;
+  color: #888;
+  margin-top: 2px;
+}
+
+/* ── Projects ── */
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.project-card {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 20px 22px;
+}
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.project-header h3 {
+  font-size: 1rem;
+  color: #1a73e8;
+}
+
+.project-date {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.project-card ul {
+  padding-left: 18px;
+  margin-bottom: 10px;
+}
+
+.project-card ul li {
+  font-size: 0.9rem;
+  color: #444;
+  margin-bottom: 4px;
+}
+
+.tech-stack {
+  font-size: 0.85rem;
+  color: #555;
+  margin-top: 8px;
+}
+
+.project-link {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 0.88rem;
+}
+
+/* ── Contact ── */
+#contact p {
+  color: #555;
+  margin-bottom: 18px;
+}
+
+.contact-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-list li {
+  font-size: 0.95rem;
+  color: #333;
+}
+
+/* ── Footer ── */
+footer {
+  text-align: center;
+  padding: 24px 20px;
+  font-size: 0.85rem;
+  color: #888;
+  border-top: 1px solid #eee;
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  #navbar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px 20px;
+  }
+
+  .nav-links {
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  #about h1 {
+    font-size: 1.7rem;
+  }
+
+  .project-header,
+  .edu-header {
+    flex-direction: column;
+  }
+}

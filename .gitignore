@@ -1,0 +1,16 @@
+# Ignore node modules in any project
+**/node_modules/
+node_modules/
+
+# Ignore production builds
+**/dist/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor settings
+.vscode/
+.idea/
+.DS_Store
